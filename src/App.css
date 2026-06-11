@@ -1,0 +1,12 @@
+.root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.button {
+  background-color: rgb(2, 2, 1);
+  color: rgb(241, 239, 239);
+}
